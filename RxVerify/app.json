@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "RxVerify",
+    "slug": "rxverify",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4F46E5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.rxverify",
+      "infoPlist": {
+        "NSCameraUsageDescription": "RxVerify needs camera access to scan medicine packets",
+        "NSPhotoLibraryUsageDescription": "RxVerify needs photo library access to select medicine images",
+        "NSLocationWhenInUseUsageDescription": "RxVerify needs location to find nearby pharmacies"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4F46E5"
+      },
+      "package": "com.yourname.rxverify",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow RxVerify to access your camera to scan medicine packets"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow RxVerify to access your photos",
+          "savePhotosPermission": "Allow RxVerify to save photos"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow RxVerify to use your location to find nearby pharmacies"
+        }
+      ]
+    ],
+    "sdkVersion": "54.0.0",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    }
+  }
+}
